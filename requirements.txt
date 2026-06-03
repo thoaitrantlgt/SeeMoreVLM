@@ -1,0 +1,12 @@
+torch 
+torchvision
+tqdm
+scikit-learn 
+matplotlib 
+seaborn
+fastapi
+uvicorn
+python-multipart
+transformers
+datasets
+pyyaml

@@ -1,0 +1,11 @@
+myenv/
+data/
+__pycache__/
+*.py[cod]
+weights/
+weights/seemore_vlm_best.pth
+weights/seemore_vlm_best (2).pth
+eval_output/
+eval_outputs/
+runs/
+.pytest_cache/

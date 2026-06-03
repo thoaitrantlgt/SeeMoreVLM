@@ -1,0 +1,30 @@
+seed: 42
+device: auto
+
+data:
+  dir: data
+  parquet_file: train-00000-of-00153-038abcb44327f394.parquet
+  url: https://huggingface.co/datasets/HuggingFaceM4/M3IT/resolve/main/data/train-00000-of-00153-038abcb44327f394.parquet
+  image_size: 224
+  batch_size: 8
+  num_workers: 0
+  max_length: 512
+
+model:
+  tokenizer_name: gpt2
+  language_model_name: gpt2
+  vision_embedding_dim: 512
+  vision_num_classes: 6
+  vision_num_layers: 6
+
+training:
+  epochs: 10
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  gradient_clip_norm: 1.0
+  use_amp: true
+
+checkpoint:
+  dir: weights
+  best_name: seemore_vlm_best.pth
+  last_name: seemore_vlm_last.pth
